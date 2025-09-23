@@ -1,0 +1,1 @@
+pyinstaller --onefile --add-data "TcAdsDll.dll;." --icon=my_icon.ico literouter.py
